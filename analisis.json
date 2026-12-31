@@ -1,0 +1,98 @@
+{
+ "fold": [
+  {
+   "fold": 1,
+   "R2": 0.69,
+   "MAE": 7.1
+  },
+  {
+   "fold": 2,
+   "R2": 0.715,
+   "MAE": 5.67
+  },
+  {
+   "fold": 3,
+   "R2": 0.456,
+   "MAE": 6.9
+  },
+  {
+   "fold": 4,
+   "R2": 0.748,
+   "MAE": 5.7
+  },
+  {
+   "fold": 5,
+   "R2": 0.686,
+   "MAE": 6.59
+  }
+ ],
+ "musim": [
+  {
+   "musim": "Barat",
+   "n": 58,
+   "MAE": 3.14,
+   "rata_aktual": 17.9,
+   "MAPE": 17.6
+  },
+  {
+   "musim": "Peralihan I",
+   "n": 51,
+   "MAE": 7.14,
+   "rata_aktual": 43.5,
+   "MAPE": 18.2
+  },
+  {
+   "musim": "Timur",
+   "n": 54,
+   "MAE": 7.53,
+   "rata_aktual": 45.8,
+   "MAPE": 17.7
+  },
+  {
+   "musim": "Peralihan II",
+   "n": 57,
+   "MAE": 5.47,
+   "rata_aktual": 34.0,
+   "MAPE": 17.2
+  }
+ ],
+ "MAPE_total": 17.7,
+ "sens": {
+  "suhu_udara_c": {
+   "min_x": 23.0,
+   "max_x": 26.4,
+   "pred_min": 43.9,
+   "pred_max": 29.9,
+   "x_puncak": 24.9,
+   "pred_puncak": 51.7
+  },
+  "curah_hujan_mm": {
+   "min_x": 0.0,
+   "max_x": 45.1,
+   "pred_min": 50.6,
+   "pred_max": 43.0,
+   "x_puncak": 1.2,
+   "pred_puncak": 52.0
+  },
+  "durasi_melaut_jam": {
+   "min_x": 2.8,
+   "max_x": 13.0,
+   "pred_min": 27.6,
+   "pred_max": 58.9,
+   "x_puncak": 11.7,
+   "pred_puncak": 65.4
+  }
+ },
+ "median": {
+  "suhu_udara_c": 24.6,
+  "curah_hujan_mm": 2.1,
+  "durasi_melaut_jam": 8.0
+ },
+ "resid": {
+  "mean": 0.2,
+  "sd": 7.79,
+  "p5": 56.8,
+  "p10": 82.7,
+  "maks": 27.5
+ }
+}

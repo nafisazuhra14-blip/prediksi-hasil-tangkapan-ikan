@@ -1,0 +1,65 @@
+[
+ {
+  "id": "U1",
+  "musim": "Barat",
+  "suhu": 27.0,
+  "hujan": 40.0,
+  "durasi": 6.0,
+  "hasil": "14.5 kg",
+  "error": 0
+ },
+ {
+  "id": "U2",
+  "musim": "Peralihan I",
+  "suhu": 28.5,
+  "hujan": 5.0,
+  "durasi": 10.0,
+  "hasil": "30.5 kg",
+  "error": 0
+ },
+ {
+  "id": "U3",
+  "musim": "Timur",
+  "suhu": 29.0,
+  "hujan": 0.0,
+  "durasi": 12.0,
+  "hasil": "44.0 kg",
+  "error": 0
+ },
+ {
+  "id": "U4",
+  "musim": "Peralihan II",
+  "suhu": 30.0,
+  "hujan": 20.0,
+  "durasi": 8.0,
+  "hasil": "33.6 kg",
+  "error": 0
+ },
+ {
+  "id": "U5",
+  "musim": "Timur",
+  "suhu": 25.0,
+  "hujan": 120.0,
+  "durasi": 3.0,
+  "hasil": "27.4 kg",
+  "error": 0
+ },
+ {
+  "id": "U6",
+  "musim": "Barat",
+  "suhu": 34.0,
+  "hujan": 0.0,
+  "durasi": 20.0,
+  "hasil": "22.6 kg",
+  "error": 0
+ },
+ {
+  "id": "U7",
+  "musim": "(default)",
+  "suhu": "-",
+  "hujan": "-",
+  "durasi": "-",
+  "hasil": "tidak ada hasil",
+  "error": 0
+ }
+]
